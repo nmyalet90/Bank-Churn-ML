@@ -1,0 +1,23 @@
+artifact_path: file:c:/Users/Usuario/Desktop/Nahu/Practia-preparacion/Bank-churn-RandomForest/notebooks/mlruns/1/models/m-7349065422f64de79b1ffb00118f35d0/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-7349065422f64de79b1ffb00118f35d0
+model_size_bytes: 18777961
+model_uuid: m-7349065422f64de79b1ffb00118f35d0
+prompts: null
+run_id: 6ad9e53aa3f747b881adc7aebd3b7510
+utc_time_created: '2026-05-30 23:14:52.327806'
